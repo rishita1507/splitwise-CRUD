@@ -44,7 +44,7 @@ body {
 h2{
     font-size:45px;
     font-weight: bold;
-    
+
 
 }
 /* Cards */
@@ -175,6 +175,12 @@ form label {
     background: #269B80;
     border-color: #269B80;
     color: white;
+}
+#expenseContainer td:nth-child(7),
+#expenseContainer th:nth-child(7) {
+    white-space: nowrap;
+    min-width: 120px;
+    text-align: center;
 }
 
 /* Mobile */
