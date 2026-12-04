@@ -1,0 +1,194 @@
+
+body {
+    background-color: #f5f7f6;
+    font-family: Arial, sans-serif;
+    color: #373b3e;
+}
+
+/* Header */
+
+.app-header {
+    background-color: #5bc5a7;
+    padding: 22px 28px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.brand-logo {
+    width: 55px;
+    height: 55px;
+    background-color: white;
+    color: #1cc29f;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+
+.brand-info h2 {
+    color: white;
+    font-size: 29px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.brand-info p {
+    color: #f0fffa;
+    margin: 5px 0 0;
+    font-size: 14px;
+}
+
+h2{
+    font-size:45px;
+    font-weight: bold;
+    
+
+}
+/* Cards */
+
+.card {
+    background-color: white;
+    border: 1px solid #e5eae8;
+    border-radius: 8px;
+    box-shadow: 0 2px 7px rgba(0,0,0,0.04);
+    transition: 0.2s;
+}
+
+.card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+h4 {
+    color: #373b3e;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* Form */
+
+form label {
+    font-weight: 600;
+    margin-bottom: 7px;
+    color: #555e59;
+}
+
+.form-control,
+.form-select {
+    padding: 11px;
+    border: 1px solid #dce5e1;
+    border-radius: 6px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #1cc29f;
+    box-shadow: 0 0 0 0.2rem rgba(28,194,159,0.15);
+}
+
+/* Buttons */
+
+.btn-success {
+    background-color: #1cc29f;
+    border-color: #1cc29f;
+    padding: 9px 22px;
+}
+
+.btn-success:hover {
+    background-color: #16a989;
+    border-color: #16a989;
+}
+
+.btn-warning {
+    padding: 9px 22px;
+}
+
+/* Summary */
+
+/* .row .card {
+    border-top: 3px solid #5bc5a7;
+}
+
+.row .card h6 {
+    color: #777f7b;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.row .card h4 {
+    color: #1cc29f;
+    margin-bottom: 0;
+    font-size: 25px;
+} */
+
+/* Table */
+
+.table {
+    vertical-align: middle;
+}
+
+.table thead th {
+    background-color: #e8f7f2;
+    color: #373b3e;
+    padding: 13px;
+    border-bottom: 2px solid #5bc5a7;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    padding: 12px;
+}
+
+.table-striped tbody tr:nth-of-type(odd) td {
+    background-color: #f7fbf9;
+}
+
+.table tbody tr:hover td {
+    background-color: #eaf8f3;
+}
+#updateBtn {
+    background: #159F82;
+    color: #ffffff;
+    border: 2px solid #159F82;
+    font-weight: 700;
+    border-radius: 8px;
+    padding: 10px 22px;
+}
+
+#updateBtn:hover {
+    background: #107D67;
+    border-color: #107D67;
+    color: #ffffff;
+}
+#submitBtn {
+    background: #94cfc1;
+    color: white;
+    border: 2px solid #35B89A;
+    font-weight: 700;
+    border-radius: 8px;
+    padding: 10px 22px;
+}
+
+#submitBtn:hover {
+    background: #269B80;
+    border-color: #269B80;
+    color: white;
+}
+
+/* Mobile */
+
+@media (max-width: 576px) {
+    .app-header {
+        padding: 17px;
+    }
+
+    .brand-info h2 {
+        font-size: 24px;
+    }
+
+    .table {
+        font-size: 13px;
+    }
+}
